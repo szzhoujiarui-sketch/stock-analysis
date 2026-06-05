@@ -45,7 +45,7 @@ class StockFetcher:
         # 判断市场
         if code_clean.startswith(('6', '9')):  # 上海
             sina_code = f"sh{code_clean}"
-        elif code_clean.startswith(('0', '3')):  # 深圳
+        elif code_clean.startswith(('0', '2', '3')):  # 深圳（含深B 200xxx）
             sina_code = f"sz{code_clean}"
         elif code.startswith(('SH', 'SH')):  # 已带前缀
             sina_code = code.lower()
